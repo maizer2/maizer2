@@ -33,9 +33,9 @@
    * Defense AI
    * AI safety
 
-* **Work in ETRI AI Safery Institute (2026.01. ~ Now)**
-   * Red Teaming
-      * LLM/VLM safety evaluation via jailbreak prompt techniques
+* **Work in ETRI AI Safery Research Section (2026.01. ~ Now)**
+   * AI Safety
+      * LLM/VLM Jailbreak Attack/Defense research
      
 ---
 
