@@ -1,42 +1,49 @@
 ### **Introduction**
 
-* My name is Hyunwoo Jin, I borned at Republic of Korea in Busan and now live in Seoul.
-* Now I work ETRI AI Safery Institute.
-* I research AI safety with a focus on jailbreaking.
-* My favorite sentence is "There is no end to learning."
+- My name is Hyunwoo Jin. I currently live in Seoul and was born in Busan, Republic of Korea.
+- I currently work at the ETRI AI Safety Institute.
+- I research AI safety with a focus on safety alignment.
+- My favorite quote is, "There is no end to learning."
 
 ---
 
 ### **Experience**
 
-* **Graduate from Undergraduate DSU in *Republic of Korea* (2016.03 ~ 2022.02)**
-   * Represent Undergraduate student CNSL Lab (2016.03 ~ 2022.02)
-      * Seminar for undergraduates
-      * Participation in the start-up club
+- **Graduated from DSU (Undergraduate), *Republic of Korea* (2016.03 ~ 2022.02)**
+  * Undergraduate Student Representative, CNSL Lab (2016.03 ~ 2022.02)
+  * Led seminars for undergraduates
+  * Participated in a start-up club
 
-* **Worked in The Sasang Women's Development Center (2020.01 ~ 2022.02)**
-   * Developed VBA program for the employee
-   * Manage company's internal Wire/Wireless network security
+- **Worked at The Sasang Women's Development Center (2020.01 ~ 2022.02)**
+  * Developed VBA programs for employees
+  * Managed the organization's internal wired/wireless network security
 
-* **Worked in 아이램기술개발 (2021.08 ~ 2021.11)**
-   * Data classification used Supervised Learning model
+- **Worked at 아이램기술개발 (2021.08 ~ 2021.11)**
+  * Performed data classification using a supervised learning model
 
-* **Master's degree at graduate school DSU in *Republic of Korea*(2022.03 ~ 2024.02)**
-   * Research visual intelligence
-      * Generation Model
+- **M.S. at DSU Graduate School, *Republic of Korea* (2022.03 ~ 2024.02)**
+  * Researched visual intelligence
+  * Generative models
 
-* **Worked in ETRI Visual Intelligence Lab (2022.03. ~ 2024.02)**
-   * AI Multi-modal
-      * VLM (Diffusion & Transformer)
+- **Worked at ETRI Visual Intelligence Lab (2022.03 ~ 2024.02)**
+  * Multimodal AI
+  * VLM (Diffusion & Transformer)
 
-* **Worked in KIDA AI·Information Planning Division (2024.10 ~ 2026.01)**
-   * Defense AI
-   * AI safety
+- **Worked at KIDA AI·Information Planning Division (2024.10 ~ 2026.01)**
+  * Defense AI
+  * AI safety
 
-* **Work in ETRI AI Safery Research Section (2026.01. ~ Now)**
-   * AI Safety
-      * LLM/VLM Jailbreak Attack/Defense research
-     
+- **Working at ETRI AI Safety Research Section (2026.01 ~ Present)**
+  * AI Safety
+  * LLM/VLM Jailbreak Attack & Defense
+  * Safety Alienment
+  * Domain specific alienment
+
+- **Incoming Ph.D. Student at Konkuk University (Prof. Sangwoo Hong's Lab) (Starting 2027.03)**
+  * Trustworthy AI
+  * Mechanistic Interpretability
+  * Model Collapse
+  
 ---
 
 ### **Paper**
