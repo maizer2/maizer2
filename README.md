@@ -29,17 +29,17 @@
   * Multimodal AI
   * VLM (Diffusion & Transformer)
 
-- **Worked at KIDA AI·Information Planning Division (2024.10 ~ 2026.01)**
+- **Worked at KIDA[https://www.kida.re.kr/index.do] AI·Information Planning Division (2024.10 ~ 2026.01)**
   * Defense AI
   * AI safety
 
-- **Working at ETRI AI Safety Research Section (2026.01 ~ Present)**
+- **Working at K-AISI[https://www.aisi.re.kr/kor], AI Safety Research Section (2026.01 ~ Present)**
   * AI Safety
   * LLM/VLM Jailbreak Attack & Defense
   * Safety Alienment
   * Domain specific alienment
 
-- **Incoming Ph.D. Student at Konkuk University (Prof. Sangwoo Hong's Lab) (Starting 2027.03)**
+- **Incoming Ph.D. Student at Konkuk University (Prof. Sangwoo Hong's Lab[https://sangwoohong.github.io/]) (Starting 2027.03)**
   * Trustworthy AI
   * Mechanistic Interpretability
   * Model Collapse
