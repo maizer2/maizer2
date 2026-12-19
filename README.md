@@ -2,7 +2,7 @@
 
 - My name is Hyunwoo Jin. I currently live in Seoul and was born in Busan, Republic of Korea.
 - I currently work at the ETRI AI Safety Institute.
-- I research AI safety with a focus on safety alignment.
+- I study LLMs and multimodal models from a data-centric perspective, with a focus on synthetic data generation and understanding model behavior through data and safety alignment.
 - My favorite quote is, "There is no end to learning."
 
 ---
